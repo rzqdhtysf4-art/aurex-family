@@ -1,0 +1,547 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>One World, One Family — Join on Telegram</title>
+  <meta name="description" content="ONE WORLD, ONE FAMILY: mutual support, shared ideas, local businesses, jobs and opportunities. Connecting people worldwide to help each other, build together, and turn ideas into reality. One World. One Family. One Humanity.">
+  <meta name="theme-color" content="#07141f">
+
+  <!-- Open Graph / social preview -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="One World, One Family">
+  <meta property="og:title" content="One World. One Family.">
+  <meta property="og:description" content="Mutual Support · Shared Ideas · Local Businesses · Jobs &amp; Opportunities. Connecting people worldwide to help each other, build together, and turn ideas into reality.">
+  <meta property="og:url" content="https://rzqdhtysf4-art.github.io/aurex-family/">
+  <meta property="og:image" content="https://rzqdhtysf4-art.github.io/aurex-family/logo.jpg">
+  <meta property="og:image:width" content="320">
+  <meta property="og:image:height" content="320">
+  <meta property="og:image:alt" content="One World, One Family logo: people holding hands around a glowing Earth">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="One World. One Family.">
+  <meta name="twitter:description" content="Connecting people worldwide to help each other, build together, and turn ideas into reality.">
+  <meta name="twitter:image" content="https://rzqdhtysf4-art.github.io/aurex-family/logo.jpg">
+
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+
+  <link rel="preload" href="fonts/fraunces.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+
+  <style>
+    /* Self-hosted, subset fonts — no external requests */
+    @font-face {
+      font-family: "Fraunces";
+      src: url("fonts/fraunces.woff2") format("woff2");
+      font-weight: 100 900;
+      font-style: normal;
+      font-display: swap;
+    }
+    @font-face {
+      font-family: "Inter";
+      src: url("fonts/inter.woff2") format("woff2");
+      font-weight: 100 900;
+      font-style: normal;
+      font-display: swap;
+    }
+
+    :root {
+      /* Palette derived from the channel logo */
+      --navy-950: #050d16;
+      --navy-900: #07141f;
+      --navy-800: #0b1b2a;
+      --navy-700: #09344b;
+      --teal-600: #134e69;
+      --teal-500: #1a6d95;
+      --cyan-400: #2a8cb1;
+      --cyan-300: #55afcd;
+      --glow:     #5ed3e9;
+      --mist:     #e3f2eb;
+      /* Warm premium accents */
+      --gold:     #dcb67a;
+      --gold-soft:#f0d9ae;
+      --cream:    #faf5ec;
+      --cream-2:  #f3ebdd;
+      --ink:      #142433;
+      --ink-soft: #4a5a68;
+
+      --serif: "Fraunces", "Iowan Old Style", Georgia, "Times New Roman", serif;
+      --sans: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+
+      --radius: 22px;
+      --shadow: 0 18px 40px -22px rgba(7, 20, 31, .35);
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: var(--sans);
+      color: var(--ink);
+      background: var(--cream);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+    img { max-width: 100%; display: block; }
+    a { color: inherit; }
+    :focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; border-radius: 8px; }
+
+    .wrap { width: min(1120px, 100% - 2.5rem); margin-inline: auto; }
+
+    /* ---------- Buttons ---------- */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: .65rem;
+      min-height: 54px;
+      padding: .9rem 1.9rem;
+      border-radius: 999px;
+      font-weight: 600;
+      font-size: 1.05rem;
+      letter-spacing: .01em;
+      text-decoration: none;
+      color: #06202f;
+      background: linear-gradient(135deg, var(--gold-soft) 0%, var(--gold) 55%, #c99f60 100%);
+      box-shadow: 0 10px 30px -10px rgba(220, 182, 122, .55), inset 0 1px 0 rgba(255,255,255,.45);
+      transition: transform .2s ease, box-shadow .2s ease, filter .2s ease;
+    }
+    .btn:hover { transform: translateY(-2px); filter: brightness(1.04); box-shadow: 0 16px 36px -12px rgba(220, 182, 122, .7), inset 0 1px 0 rgba(255,255,255,.45); }
+    .btn:active { transform: translateY(0); }
+    .btn svg { width: 22px; height: 22px; flex: none; }
+
+    /* ---------- Hero ---------- */
+    .hero {
+      position: relative;
+      isolation: isolate;
+      color: var(--mist);
+      text-align: center;
+      background:
+        radial-gradient(60% 45% at 50% 22%, rgba(46, 150, 190, .38) 0%, rgba(46, 150, 190, 0) 70%),
+        radial-gradient(90% 60% at 50% 110%, rgba(9, 52, 75, .9) 0%, rgba(9, 52, 75, 0) 70%),
+        linear-gradient(180deg, var(--navy-900) 0%, var(--navy-800) 55%, #0a2536 100%);
+      padding: 3.25rem 0 5.5rem;
+      overflow: hidden;
+    }
+    /* tiny stars */
+    .hero::before {
+      content: "";
+      position: absolute; inset: 0; z-index: -1;
+      background-image:
+        radial-gradient(1.2px 1.2px at 12% 18%, rgba(255,255,255,.55), transparent 60%),
+        radial-gradient(1px 1px at 82% 12%, rgba(255,255,255,.45), transparent 60%),
+        radial-gradient(1.4px 1.4px at 68% 32%, rgba(180,235,250,.55), transparent 60%),
+        radial-gradient(1px 1px at 24% 46%, rgba(255,255,255,.35), transparent 60%),
+        radial-gradient(1.2px 1.2px at 90% 55%, rgba(255,255,255,.4), transparent 60%),
+        radial-gradient(1px 1px at 8% 72%, rgba(255,255,255,.3), transparent 60%),
+        radial-gradient(1.2px 1.2px at 42% 8%, rgba(255,255,255,.5), transparent 60%),
+        radial-gradient(1px 1px at 55% 60%, rgba(255,255,255,.25), transparent 60%);
+      pointer-events: none;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: .6rem;
+      font-size: .78rem;
+      font-weight: 600;
+      letter-spacing: .22em;
+      text-transform: uppercase;
+      color: var(--gold-soft);
+      margin: 0 0 1.75rem;
+    }
+    .eyebrow::before, .eyebrow::after {
+      content: ""; width: 28px; height: 1px;
+      background: linear-gradient(90deg, transparent, var(--gold));
+    }
+    .eyebrow::after { background: linear-gradient(90deg, var(--gold), transparent); }
+
+    .logo-ring {
+      position: relative;
+      width: clamp(170px, 46vw, 250px);
+      aspect-ratio: 1;
+      margin: 0 auto 2rem;
+      border-radius: 50%;
+      padding: 6px;
+      background: conic-gradient(from 210deg, var(--gold), var(--glow), var(--teal-500), var(--gold));
+      box-shadow:
+        0 0 0 1px rgba(220,182,122,.25),
+        0 0 60px 6px rgba(94, 211, 233, .35),
+        0 0 120px 20px rgba(42, 140, 177, .18);
+    }
+    .logo-ring img {
+      width: 100%; height: 100%;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 3px solid var(--navy-900);
+    }
+
+    .hero h1 {
+      font-family: var(--serif);
+      font-weight: 500;
+      font-size: clamp(2.7rem, 11.5vw, 5.6rem);
+      line-height: 1.02;
+      letter-spacing: -.015em;
+      margin: 0 0 1.1rem;
+      color: #fff;
+      font-variation-settings: "SOFT" 40, "opsz" 144;
+    }
+    .hero h1 span { display: block; }
+    .hero h1 .gold {
+      background: linear-gradient(180deg, #f6e3bd 0%, var(--gold) 60%, #c89d5d 100%);
+      -webkit-background-clip: text; background-clip: text;
+      color: transparent;
+      font-style: italic;
+      font-weight: 450;
+    }
+
+    .tagline {
+      max-width: 36rem;
+      margin: 0 auto 2.1rem;
+      font-size: clamp(1.02rem, 2.6vw, 1.22rem);
+      color: rgba(227, 242, 235, .86);
+    }
+
+    .hero-cta { display: flex; flex-direction: column; align-items: center; gap: 1rem; }
+    .handle {
+      font-size: .92rem;
+      color: rgba(227, 242, 235, .65);
+      text-decoration: none;
+      letter-spacing: .04em;
+    }
+    .handle:hover { color: var(--gold-soft); }
+
+    /* curved transition */
+    .hero-curve {
+      position: absolute; left: 0; right: 0; bottom: -1px;
+      height: 60px;
+      pointer-events: none;
+    }
+    .hero-curve svg { width: 100%; height: 100%; display: block; }
+
+    /* ---------- Sections ---------- */
+    section { padding: 4.5rem 0; }
+    .section-label {
+      display: inline-block;
+      font-size: .78rem;
+      font-weight: 700;
+      letter-spacing: .24em;
+      text-transform: uppercase;
+      color: #9a7440;
+      margin: 0 0 .8rem;
+    }
+    .section-title {
+      font-family: var(--serif);
+      font-weight: 500;
+      font-size: clamp(2.1rem, 6vw, 3.3rem);
+      line-height: 1.1;
+      margin: 0 0 .9rem;
+      letter-spacing: -.01em;
+      color: var(--navy-800);
+    }
+    .section-head { text-align: center; max-width: 640px; margin: 0 auto 2.6rem; }
+    .section-sub { margin: 0; color: var(--ink-soft); font-size: 1.05rem; }
+
+    /* ---------- Mission cards ---------- */
+    .mission { background: var(--cream); padding-top: 3.5rem; }
+    .cards {
+      list-style: none; padding: 0; margin: 0;
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1rem;
+    }
+    .card {
+      position: relative;
+      background: #fffdf9;
+      border: 1px solid rgba(154, 116, 64, .14);
+      border-radius: var(--radius);
+      padding: 1.6rem 1.5rem 1.7rem;
+      box-shadow: var(--shadow);
+      overflow: hidden;
+      transition: transform .25s ease, box-shadow .25s ease;
+    }
+    .card::after {
+      content: "";
+      position: absolute; top: 0; left: 0; right: 0; height: 3px;
+      background: linear-gradient(90deg, var(--gold), var(--glow));
+      opacity: .85;
+    }
+    @media (hover: hover) {
+      .card:hover { transform: translateY(-4px); box-shadow: 0 26px 50px -24px rgba(7, 20, 31, .4); }
+    }
+    .icon {
+      width: 58px; height: 58px;
+      display: grid; place-items: center;
+      border-radius: 18px;
+      font-size: 1.8rem;
+      line-height: 1;
+      background: linear-gradient(145deg, #e9f6f8 0%, #d8eef3 100%);
+      border: 1px solid rgba(26, 109, 149, .14);
+      margin-bottom: 1.1rem;
+    }
+    .card h3 {
+      font-family: var(--serif);
+      font-weight: 600;
+      font-size: 1.45rem;
+      margin: 0 0 .4rem;
+      color: var(--navy-800);
+    }
+    .card p { margin: 0; color: var(--ink-soft); font-size: 1rem; }
+
+    @media (min-width: 640px) {
+      .cards { grid-template-columns: repeat(2, 1fr); gap: 1.25rem; }
+    }
+    @media (min-width: 1000px) {
+      .cards { grid-template-columns: repeat(6, 1fr); gap: 1.5rem; }
+      .card { grid-column: span 2; padding: 2rem 1.9rem 2.1rem; }
+      /* centre the last two cards */
+      .card:nth-child(4) { grid-column: 2 / span 2; }
+      .card:nth-child(5) { grid-column: 4 / span 2; }
+    }
+
+    /* ---------- Our Dream ---------- */
+    .dream {
+      position: relative;
+      isolation: isolate;
+      color: var(--mist);
+      background:
+        radial-gradient(70% 80% at 85% 10%, rgba(42, 140, 177, .28) 0%, transparent 70%),
+        radial-gradient(60% 70% at 10% 100%, rgba(19, 78, 105, .55) 0%, transparent 70%),
+        linear-gradient(160deg, var(--navy-800) 0%, var(--navy-900) 100%);
+      text-align: center;
+      overflow: hidden;
+    }
+    .dream .section-label { color: var(--gold); }
+    .dream .section-title { color: #fff; }
+    .dream-inner { max-width: 760px; margin: 0 auto; }
+    .dream-lead {
+      font-family: var(--serif);
+      font-weight: 400;
+      font-size: clamp(1.55rem, 4.6vw, 2.35rem);
+      line-height: 1.3;
+      color: #fff;
+      margin: 0 0 1.6rem;
+    }
+    .dream-lead em { font-style: italic; color: var(--gold-soft); }
+    .dream-text {
+      font-size: 1.08rem;
+      color: rgba(227, 242, 235, .82);
+      margin: 0 auto 2.2rem;
+      max-width: 34rem;
+    }
+    .truths {
+      list-style: none; padding: 0; margin: 0;
+      display: grid; gap: .75rem;
+    }
+    .truths li {
+      padding: 1rem 1.2rem;
+      border-radius: 16px;
+      border: 1px solid rgba(220, 182, 122, .28);
+      background: rgba(255, 255, 255, .04);
+      font-family: var(--serif);
+      font-size: 1.2rem;
+      color: #fff;
+    }
+    @media (min-width: 760px) {
+      .truths { grid-template-columns: repeat(3, 1fr); gap: 1rem; }
+    }
+
+    /* ---------- Final CTA ---------- */
+    .cta {
+      text-align: center;
+      background:
+        radial-gradient(60% 70% at 50% 0%, rgba(94, 211, 233, .18) 0%, transparent 70%),
+        var(--cream-2);
+    }
+    .cta-title {
+      font-family: var(--serif);
+      font-weight: 500;
+      font-size: clamp(1.9rem, 6vw, 3rem);
+      line-height: 1.15;
+      color: var(--navy-800);
+      margin: 0 0 1rem;
+    }
+    .cta-text { margin: 0 auto 1.2rem; max-width: 34rem; color: var(--ink-soft); font-size: 1.08rem; }
+    .motto span { display: inline-block; white-space: nowrap; }
+    .motto {
+      font-family: var(--serif);
+      font-weight: 600;
+      letter-spacing: .14em;
+      text-transform: uppercase;
+      font-size: clamp(.95rem, 3.2vw, 1.2rem);
+      color: #8a6633;
+      margin: 1.6rem 0 .4rem;
+    }
+    .cta-sub { margin: 0 auto 2.2rem; color: var(--ink-soft); font-style: italic; font-family: var(--serif); font-size: 1.2rem; }
+    .cta .btn {
+      color: #fff;
+      background: linear-gradient(135deg, #1d7fa6 0%, var(--teal-600) 100%);
+      box-shadow: 0 12px 30px -12px rgba(19, 78, 105, .6), inset 0 1px 0 rgba(255,255,255,.2);
+    }
+    .cta .btn:hover { box-shadow: 0 18px 36px -12px rgba(19, 78, 105, .75), inset 0 1px 0 rgba(255,255,255,.2); }
+
+    /* ---------- Footer ---------- */
+    footer {
+      background: var(--navy-950);
+      color: rgba(227, 242, 235, .7);
+      padding: 2.6rem 0 2.2rem;
+      text-align: center;
+      font-size: .92rem;
+    }
+    .footer-brand {
+      display: inline-flex; align-items: center; gap: .7rem;
+      color: #fff; text-decoration: none;
+      font-family: var(--serif); font-size: 1.15rem;
+      margin-bottom: 1rem;
+    }
+    .footer-brand img { width: 38px; height: 38px; border-radius: 50%; border: 1.5px solid rgba(220,182,122,.6); }
+    .footer-links { display: flex; justify-content: center; gap: 1.4rem; margin-bottom: 1rem; }
+    .footer-links a { color: var(--gold-soft); text-decoration: none; }
+    .footer-links a:hover { text-decoration: underline; }
+    footer p { margin: 0; }
+
+    /* tablet: centre the lone fifth card */
+    @media (min-width: 640px) and (max-width: 999px) {
+      .card:nth-child(5) { grid-column: 1 / -1; width: calc(50% - .625rem); justify-self: center; }
+    }
+    /* very small phones */
+    @media (max-width: 350px) {
+      .eyebrow { letter-spacing: .14em; font-size: .72rem; gap: .45rem; }
+      .eyebrow::before, .eyebrow::after { width: 14px; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after { transition: none !important; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Telegram icon (inline SVG) -->
+  <svg style="display:none" aria-hidden="true">
+    <symbol id="tg" viewBox="0 0 24 24">
+      <path fill="currentColor" d="M21.94 4.3 18.9 19.2c-.23 1.02-.84 1.27-1.7.79l-4.7-3.46-2.27 2.18c-.25.25-.46.46-.94.46l.33-4.78 8.7-7.86c.38-.34-.08-.53-.59-.19L6.98 13.1l-4.63-1.45c-1.01-.31-1.03-1.01.21-1.5L20.64 3.1c.84-.31 1.57.2 1.3 1.2Z"/>
+    </symbol>
+  </svg>
+
+  <!-- ================= HERO ================= -->
+  <header class="hero">
+    <div class="wrap">
+      <p class="eyebrow">🌍 One World, One Family ❤️</p>
+
+      <div class="logo-ring">
+        <img src="logo.jpg" width="320" height="320" alt="One World, One Family logo: people from around the world holding hands around a glowing Earth">
+      </div>
+
+      <h1>
+        <span>One World.</span>
+        <span class="gold">One Family.</span>
+      </h1>
+
+      <p class="tagline">Connecting people worldwide to help each other, build together, and turn ideas into reality.</p>
+
+      <div class="hero-cta">
+        <a class="btn" href="https://t.me/aurexfamily" target="_blank" rel="noopener">
+          <svg aria-hidden="true"><use href="#tg"/></svg>
+          Join on Telegram
+        </a>
+        <a class="handle" href="https://t.me/aurexfamily" target="_blank" rel="noopener">@aurexfamily</a>
+      </div>
+    </div>
+
+    <div class="hero-curve" aria-hidden="true">
+      <svg viewBox="0 0 1440 60" preserveAspectRatio="none">
+        <path d="M0 60V30C240 0 480 0 720 18s480 24 720-6v48Z" fill="#faf5ec"/>
+      </svg>
+    </div>
+  </header>
+
+  <main>
+    <!-- ================= MISSION ================= -->
+    <section class="mission" id="mission" aria-labelledby="mission-title">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="section-label">💙 Our Mission</p>
+          <h2 class="section-title" id="mission-title">What brings us together</h2>
+          <p class="section-sub">We believe the world becomes a better place when people help each other, share ideas, and build opportunities together.</p>
+        </div>
+
+        <ul class="cards">
+          <li class="card">
+            <div class="icon" aria-hidden="true">🤝</div>
+            <h3>Help Each Other</h3>
+            <p>Share knowledge, kindness, and support.</p>
+          </li>
+          <li class="card">
+            <div class="icon" aria-hidden="true">💡</div>
+            <h3>Share Ideas</h3>
+            <p>Turn great ideas into real projects.</p>
+          </li>
+          <li class="card">
+            <div class="icon" aria-hidden="true">🌱</div>
+            <h3>Build Together</h3>
+            <p>Create locally owned businesses and stronger communities.</p>
+          </li>
+          <li class="card">
+            <div class="icon" aria-hidden="true">💼</div>
+            <h3>Create Opportunities</h3>
+            <p>Connect people with jobs, skills, and entrepreneurship.</p>
+          </li>
+          <li class="card">
+            <div class="icon" aria-hidden="true">🌐</div>
+            <h3>Think Globally</h3>
+            <p>Build a worldwide community and, step by step, a global digital platform connecting people and businesses.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ================= OUR DREAM ================= -->
+    <section class="dream" id="dream" aria-labelledby="dream-title">
+      <div class="wrap dream-inner">
+        <p class="section-label">🚀 Our Dream</p>
+        <h2 class="section-title" id="dream-title">A bigger vision for tomorrow</h2>
+        <p class="dream-lead">A world where people don’t just work for themselves, <em>but also help their communities grow.</em></p>
+        <p class="dream-text">We are starting with a simple community today, with a bigger vision for tomorrow.</p>
+        <ul class="truths">
+          <li>Every person matters.</li>
+          <li>Every idea has potential.</li>
+          <li>Every act of kindness counts.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ================= FINAL CTA ================= -->
+    <section class="cta" id="join" aria-labelledby="cta-title">
+      <div class="wrap">
+        <h2 class="cta-title" id="cta-title">Join the journey.</h2>
+        <p class="cta-text">Share your ideas. Help someone. Build something meaningful.</p>
+        <p class="motto"><span>🌍 One World.</span> <span>One Family.</span> <span>One Humanity.</span></p>
+        <p class="cta-sub">Together, we can build a better future.&nbsp;❤️</p>
+        <a class="btn" href="https://t.me/aurexfamily" target="_blank" rel="noopener">
+          <svg aria-hidden="true"><use href="#tg"/></svg>
+          Join on Telegram
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer>
+    <div class="wrap">
+      <a class="footer-brand" href="https://t.me/aurexfamily" target="_blank" rel="noopener">
+        <img src="logo.jpg" width="38" height="38" alt="" loading="lazy">
+        One World, One Family
+      </a>
+      <div class="footer-links">
+        <a href="https://t.me/aurexfamily" target="_blank" rel="noopener">Telegram · @aurexfamily</a>
+      </div>
+      <p>© 2026 One World One Family</p>
+    </div>
+  </footer>
+
+</body>
+</html>
