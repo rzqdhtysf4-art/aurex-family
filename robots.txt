@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://rzqdhtysf4-art.github.io/aurex-family/sitemap.xml
